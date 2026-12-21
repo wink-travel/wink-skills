@@ -21,18 +21,22 @@ The specific outcome. If there are two reasonable interpretations, say which one
 
 **Source of truth:**
 The Wink public API docs (https://docs.wink.travel) and the MCP server the skills reference. Read AGENTS.md first.
+
 <!-- Required for anything about product behaviour, pricing, availability, legal terms or API contracts. Link the spec, schema, doc or file. -->
 
 **Done when:**
+
 - [ ] <specific, checkable outcome>
 - [ ] No unrelated files changed
 
 **Stack:** Portable agent skills under `skills/`, TypeScript tooling, Prettier.
 
 **Verify with:**
+
 - `npm ci` and the scripts in package.json (lint/format/validate)
 
 **Constraints for this repository:**
+
 - Each skill is one directory under `skills/`: keep a change inside one skill unless the issue says otherwise.
 - A skill must not state product behaviour that the public docs or API schemas do not support.
 - Follow AGENTS.md.
