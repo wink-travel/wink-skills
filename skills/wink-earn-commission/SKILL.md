@@ -60,4 +60,8 @@ Keep attribution intact when embedding, shortening or syndicating. A generic sho
 - Report the account associated with the asset, its URL and environment, and anything still preventing publication or sale. Do not claim an asset was published because a draft exists.
 - When Analytics is connected, compare attributed bookings and commission across offers. Distinguish clicks, estimates, confirmed earnings and withdrawable funds; respect the applicable booking, cancellation and payout terms.
 
+## CLI fallback
+
+If the Wink MCP is not connected, the `wink` CLI covers many of the same tools. Most MCPs above map to command groups: `studio` (including `studio analytics`), `link-manager`, `social`, `payment` and `settings`; the `wink-cli-studio` and `wink-cli-publish` skills cover the common jobs. Install it and its skills with `brew install wink-travel/tap/wink-cli` and `wink skills install`, then follow the `wink-cli` skill for sign-in and accounts. Find the command for an MCP tool with `wink commands --mcp-tool <name>`, and preview any change with `--dry-run` first.
+
 For missing tools or current connection details, consult the [MCP guide](https://wink.travel/developers/mcp/). Verify commercial terms from the account's live hotel/channel settings and [Wink's affiliate guide](https://wink.travel/resources/hotel-affiliate-programs/).

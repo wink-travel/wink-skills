@@ -42,7 +42,7 @@ Use the Wink MCP as the source of truth. Do not guess endpoint shapes or copy st
 - Existing code can be stale relative to the live MCP contract. Call out the mismatch directly.
 - Product behavior may live in docs even when request and response structure lives in OpenAPI.
 - Authentication setup lives in docs as well as the spec. Do not stop at `oauth2` or `Bearer` labels without opening the auth guide.
-- If the Wink MCP is unavailable or the contract cannot be verified, stop and report that blocker instead of guessing.
+- If the Wink MCP is unavailable or the contract cannot be verified, stop and report that blocker instead of guessing. The CLI is not a contract source for this skill; its `wink schema` output only describes CLI commands.
 
 ## Validation Loop
 

@@ -40,4 +40,8 @@ Confirm success only from the server (`PAYMENT_SUCCEEDED` for the pay tool). Ret
 
 For details or receipts, locate the booking using `booking_search` or `booking_search_list`, then call `booking_get` or `booking_receipt_get` with the actual booking ID.
 
+## CLI fallback
+
+If the Wink MCP is not connected, the `wink` CLI covers many of the same tools. Search and booking lookups have commands, but quoting and payment (`agentic_booking_quote`, `agentic_booking_pay`) have none, so say that a booking needs the MCP rather than improvising. Install it and its skills with `brew install wink-travel/tap/wink-cli` and `wink skills install`, then follow the `wink-cli` skill for sign-in and accounts. Find the command for an MCP tool with `wink commands --mcp-tool <name>`, and preview any change with `--dry-run` first.
+
 For missing capabilities, consult the [booking guide](https://wink.travel/developers/agentic-payments/) or Wink Docs MCP rather than guessing calls.
